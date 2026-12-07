@@ -3,7 +3,7 @@
 # Parth Jayendrakumar Chauhan
 
 ### *"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन"*
-> *"Focus on your actions and duty, not on attachment to result."*  
+> *"You have right to action only, never to fruits."*  
 
 ---
 
