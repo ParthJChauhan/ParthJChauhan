@@ -3,7 +3,7 @@
 # Parth Jayendrakumar Chauhan
 
 ### *"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन"*
-> *"You have right to action only, never to fruits."*  
+> *"You  only have the right to action, never to its fruits."*  
 
 ---
 
