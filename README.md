@@ -32,7 +32,7 @@ Welcome to my personal showcase repository. Here you will find an overview of th
 
 ---
 
-### 📌 Featured Project
+### ✨ My Personal Hand-written Project 🔥🔥🔥
 
 #### 📝 [ToDo List App](https://github.com/ParthJChauhan/ToDo-list-app)
 * **Tech Stack:** HTML5, CSS3, JavaScript
